@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/aurora/hero.svg" alt="MD Tamiul Alam | Full-Stack &amp; Wix Headless Developer | Rajshahi, Bangladesh" width="100%"/>
+<img src="./assets/aurora/hero.svg" alt="MD Tamiul Alam | Full-Stack &amp; Wix Developer | Rajshahi, Bangladesh" width="100%"/>
 
 <img src="./assets/aurora/ticker.svg" width="100%" alt="Animated focus areas: React, Next.js, TypeScript, Wix Headless, SaaS and motion UI"/>
 
