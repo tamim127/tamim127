@@ -1,3 +1,3 @@
-# Neon profile design
+# AURORA / Profile design
 
-The README uses original self-contained SVG graphics in assets/neon/. Motion is declarative SVG/SMIL, not browser JavaScript. Project graphics are illustrative. Third-party live stats may rate-limit. The working contribution snake workflow and previous assets are preserved. All navigation and project links are HTML anchors outside SVG images. No mock statistics, fake activity or placeholder resume links are published.
+Local artwork in assets/aurora/ uses original SVG graphics and declarative motion. The terminal is an illustrative development process, not live execution logs. The repository count and selected commit timeline are verified dated snapshots, not live metrics; update these SVGs when desired. Existing GitHub stats widgets and contribution snake provide dynamic data. Project covers are conceptual, not screenshots. Old assets and the existing contribution workflow are retained. No JavaScript is embedded in the README. SVG motion may vary by browser/viewer.
