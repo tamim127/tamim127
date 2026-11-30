@@ -26,7 +26,11 @@ I'm a developer from Rajshahi, Bangladesh with a Diploma in Computer Science. I 
 <img src="./assets/neon/toolkit.svg" alt="Frontend, backend, Wix CMS, tools and motion technology stack" width="100%"/>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,mongodb,postgres,firebase,threejs,figma,git,docker,cloudflare,vercel&amp;perline=8" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,astro,tailwind,materialui,threejs,figma,ps,svg,nodejs,express,nestjs,mongodb,postgres,firebase,npm,pnpm,vitest,postman,git,github,githubactions,docker,cloudflare,vercel,netlify,vscode&amp;perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Astro, Tailwind CSS, Material UI, Three.js, Figma, Photoshop, SVG, Node.js, Express, NestJS, MongoDB, PostgreSQL, Firebase, npm, pnpm, Vitest, Postman, Git, GitHub, GitHub Actions, Docker, Cloudflare, Vercel, Netlify, VS Code"/>
+<br/>
+<img src="./assets/aurora/specialized-tools.svg" width="440" alt="Wix, GSAP, Stripe, shadcn/ui, Radix UI, Zod, Drizzle ORM, TanStack Query"/>
+<br/>
+<sub>Full-stack development · Wix Studio &amp; Velo · SaaS architecture · Creative motion · CI/CD</sub>
 </div>
 
 ## Engineering
