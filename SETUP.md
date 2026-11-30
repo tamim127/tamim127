@@ -1,3 +1,7 @@
-# Profile maintenance
+# SIGNAL profile design
 
-The root README appears on the GitHub profile. Edit README.md and the SVGs in assets/ to customize it. The contribution workflow generates the light and dark snake assets daily and can be run manually in Actions. Live stats and skill icons use public third-party services and may be temporarily unavailable. Project links point to public repositories. The original banner remains in assets/.
+The profile README is a native GitHub Markdown document with original SVG graphics in assets/signal/. SVGs are self-contained, with gradients, static base artwork and declarative SMIL motion. No JavaScript or remote fonts are needed for the artwork. Image rendering and animation support depend on the viewer.
+
+The existing contribution snake workflow generates assets/snake-light.svg and assets/snake-dark.svg daily. Do not overwrite those generated files. GitHub stats, visitor counter, typing and technology icons rely on third-party services; the rest of the artwork is local. Project covers are conceptual vector illustrations, not product screenshots. Existing assets and Git history are retained.
+
+Edit README.md to update links or profile details. Edit the SVG files directly for design changes.
