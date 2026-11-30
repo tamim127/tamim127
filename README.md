@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/afterlight/hero.svg" width="100%" alt="MD Tamiul Alam | Full-Stack and Wix Headless Developer | Rajshahi, Bangladesh"/>
+<img src="./assets/aurora/hero.svg" alt="MD Tamiul Alam | Full-Stack &amp; Wix Headless Developer | Rajshahi, Bangladesh" width="100%"/>
 
-<img src="./assets/afterlight/focus.svg" width="100%" alt="Animated focus areas"/>
+<img src="./assets/aurora/ticker.svg" width="100%" alt="Animated focus areas: React, Next.js, TypeScript, Wix Headless, SaaS and motion UI"/>
 
-<a href="https://tamiul-alam-portfolio.vercel.app/"><img src="./assets/afterlight/portfolio.svg" width="32%" alt="Explore portfolio"/></a>
-<a href="mailto:eishatahmedtamim70@gmail.com"><img src="./assets/afterlight/email.svg" width="32%" alt="Email me"/></a>
-<a href="https://github.com/tamim127?tab=repositories"><img src="./assets/afterlight/repositories.svg" width="32%" alt="Explore repositories"/></a>
+<a href="https://tamiul-alam-portfolio.vercel.app/"><img src="./assets/neon/portfolio.svg" alt="Explore portfolio" width="32%"/></a>
+<a href="mailto:eishatahmedtamim70@gmail.com"><img src="./assets/neon/email.svg" alt="Get in touch" width="32%"/></a>
+<a href="https://github.com/tamim127?tab=repositories"><img src="./assets/neon/repositories.svg" alt="View repositories" width="32%"/></a>
 
 </div>
 
 ## About
 
-<img src="./assets/afterlight/about.svg" width="100%" alt="Developer DNA: Full-stack, Wix Headless and product engineering"/>
+<img src="./assets/aurora/about.svg" alt="Build for people. Engineer for scale. Full-stack development, Wix Headless, SaaS and product engineering." width="100%"/>
 
 <details>
 <summary>Developer profile / source</summary>
@@ -23,7 +23,7 @@ I'm a developer from Rajshahi, Bangladesh with a Diploma in Computer Science. I 
 
 ## Toolkit
 
-<img src="./assets/afterlight/stack.svg" width="100%" alt="Technology system: interface, server, data, Wix, motion and delivery"/>
+<img src="./assets/neon/toolkit.svg" alt="Frontend, backend, Wix CMS, tools and motion technology stack" width="100%"/>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,mongodb,postgres,firebase,threejs,figma,git,docker,cloudflare,vercel&amp;perline=8" alt="Technology icons"/>
@@ -31,17 +31,17 @@ I'm a developer from Rajshahi, Bangladesh with a Diploma in Computer Science. I 
 
 ## Engineering
 
-<img src="./assets/afterlight/architecture.svg" width="100%" alt="Conceptual system architecture: UI, API, data and cross-cutting systems"/>
+<img src="./assets/aurora/workflow.svg" alt="Discover, plan, build, deploy, scale" width="100%"/>
 
-<img src="./assets/afterlight/process.svg" width="100%" alt="Animated delivery workflow"/>
+<img src="./assets/aurora/terminal.svg" width="100%" alt="Illustrative development terminal: design, build, verify, deliver"/>
 
 ## Selected work
 
-Four engineering projects, from modular SaaS to the Wix ecosystem.
+<img src="./assets/neon/work-title.svg" alt="Selected work" width="100%"/>
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/tamim127/Nirvor-ERP"><img src="./assets/afterlight/nirvor.svg" alt="Nirvor ERP: Modular ERP architecture for tenant-aware business workflows." width="100%"/></a><br/><a href="https://github.com/tamim127/Nirvor-ERP">Nirvor ERP · Source code</a></td><td width="50%" valign="top"><a href="https://github.com/tamim127/Wix-Dashboard-App"><img src="./assets/afterlight/flexidash.svg" alt="FlexiDash: Member dashboards, roles, layout control and audit logging." width="100%"/></a><br/><a href="https://github.com/tamim127/Wix-Dashboard-App">FlexiDash · Source code</a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/tamim127/Multi-Tenant-School-Management"><img src="./assets/afterlight/education.svg" alt="Education SaaS: Configurable academic structures and tenant-aware identity." width="100%"/></a><br/><a href="https://github.com/tamim127/Multi-Tenant-School-Management">Education SaaS · Source code</a></td><td width="50%" valign="top"><a href="https://github.com/tamim127/Multi-vendor-e-commerce-platform"><img src="./assets/afterlight/market.svg" alt="Marketplace: Multi-vendor storefront and modular commerce architecture." width="100%"/></a><br/><a href="https://github.com/tamim127/Multi-vendor-e-commerce-platform">Marketplace · Source code</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/tamim127/Nirvor-ERP"><img src="./assets/aurora/nirvor.svg" alt="Nirvor ERP: Modular ERP architecture for tenant-aware business workflows." width="100%"/></a><br/><a href="https://github.com/tamim127/Nirvor-ERP">Nirvor ERP · Source code</a></td><td width="50%" valign="top"><a href="https://github.com/tamim127/Wix-Dashboard-App"><img src="./assets/aurora/flexidash.svg" alt="FlexiDash: Member dashboards, roles, layout control and audit logging." width="100%"/></a><br/><a href="https://github.com/tamim127/Wix-Dashboard-App">FlexiDash · Source code</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/tamim127/Multi-Tenant-School-Management"><img src="./assets/aurora/education.svg" alt="Education SaaS: Configurable academic structures and tenant-aware identity." width="100%"/></a><br/><a href="https://github.com/tamim127/Multi-Tenant-School-Management">Education SaaS · Source code</a></td><td width="50%" valign="top"><a href="https://github.com/tamim127/Multi-vendor-e-commerce-platform"><img src="./assets/aurora/market.svg" alt="Marketplace: Multi-vendor storefront and modular commerce architecture." width="100%"/></a><br/><a href="https://github.com/tamim127/Multi-vendor-e-commerce-platform">Marketplace · Source code</a></td></tr>
 </table>
 
 <sub>Project covers are conceptual UI illustrations, not screenshots. ERP, education and marketplace systems are in development.</sub>
@@ -62,7 +62,7 @@ Four engineering projects, from modular SaaS to the Wix ecosystem.
 
 ## Activity
 
-Public development snapshot and contribution activity.
+<img src="./assets/neon/activity-title.svg" alt="Activity and statistics" width="100%"/>
 
 <img src="./assets/aurora/activity.svg" width="100%" alt="Public repository snapshot, verified November 30, 2026"/>
 
@@ -91,13 +91,13 @@ Public development snapshot and contribution activity.
 
 ## Contact
 
-<img src="./assets/afterlight/footer.svg" width="100%" alt="Make something meaningful. Available for collaboration."/>
+<img src="./assets/aurora/footer.svg" alt="Let's build something real. Open to collaboration." width="100%"/>
 
 <div align="center">
 
-<a href="https://tamiul-alam-portfolio.vercel.app/"><img src="./assets/afterlight/portfolio.svg" width="32%" alt="Explore portfolio"/></a>
-<a href="mailto:eishatahmedtamim70@gmail.com"><img src="./assets/afterlight/email.svg" width="32%" alt="Email me"/></a>
-<a href="https://github.com/tamim127?tab=repositories"><img src="./assets/afterlight/repositories.svg" width="32%" alt="Explore repositories"/></a>
+<a href="https://tamiul-alam-portfolio.vercel.app/"><img src="./assets/neon/portfolio.svg" alt="Explore portfolio" width="32%"/></a>
+<a href="mailto:eishatahmedtamim70@gmail.com"><img src="./assets/neon/email.svg" alt="Get in touch" width="32%"/></a>
+<a href="https://github.com/tamim127?tab=repositories"><img src="./assets/neon/repositories.svg" alt="View repositories" width="32%"/></a>
 
 [Email](mailto:eishatahmedtamim70@gmail.com) · [X](https://x.com/EishatTamim70) · [GitHub](https://github.com/tamim127)
 
